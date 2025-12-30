@@ -1,4 +1,4 @@
-package com.example.demo.com.util;
+package com.example.demo.common.util;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;

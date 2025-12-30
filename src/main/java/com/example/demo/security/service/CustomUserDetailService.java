@@ -1,6 +1,6 @@
 package com.example.demo.security.service;
 
-import com.example.demo.com.dao.CommonDAO;
+import com.example.demo.common.dao.CommonDAO;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

@@ -1,4 +1,4 @@
-package com.example.demo.com.util;
+package com.example.demo.common.util;
 
 import tools.jackson.databind.ObjectMapper;
 

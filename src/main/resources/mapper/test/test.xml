@@ -8,4 +8,14 @@
         SELECT 1
         FROM DUAL
     </select>
+
+    <select id="selectCodeDetail" resultType="map" parameterType="map">
+        SELECT GROUP_CODE, CODE, CODE_NAME, SORT_ORDER, DESCRIPTION, USE_YN, CREATED_AT, UPDATED_AT
+        FROM CODE_DETAIL
+        <where>
+            <if test="GROUP_CODE != null and GROUP_CODE != ''">
+                GROUP_CODE = #{GROUP_CODE}
+            </if>
+        </where>
+    </select>
 </mapper>

@@ -1,6 +1,6 @@
-package com.example.demo.com.aspect;
+package com.example.demo.common.aspect;
 
-import com.example.demo.com.util.LogUtil;
+import com.example.demo.common.util.LogUtil;
 import lombok.extern.slf4j.Slf4j;
 import org.aspectj.lang.JoinPoint;
 import org.aspectj.lang.annotation.Aspect;
@@ -12,7 +12,7 @@ import org.springframework.stereotype.Component;
 @Aspect
 public class DaoLoggingAspect {
 
-    @Before("execution(public * com.example.demo.com.dao.CommonDAO.*(..))")
+    @Before("execution(public * com.example.demo.common.dao.CommonDAO.*(..))")
     public void logFirstParamAndProceed(JoinPoint joinPoint) {
 
         String methodName = joinPoint.getSignature().getName();
