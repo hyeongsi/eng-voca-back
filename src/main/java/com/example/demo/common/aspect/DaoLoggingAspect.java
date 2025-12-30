@@ -12,7 +12,7 @@ import org.springframework.stereotype.Component;
 @Aspect
 public class DaoLoggingAspect {
 
-    @Before("execution(public * com.example.demo.common.dao.CommonDAO.*(..))")
+    @Before("execution(public * com.example.demo.common.dao..*(..))")
     public void logFirstParamAndProceed(JoinPoint joinPoint) {
 
         String methodName = joinPoint.getSignature().getName();
