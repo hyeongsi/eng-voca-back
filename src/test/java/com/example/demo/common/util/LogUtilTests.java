@@ -39,14 +39,17 @@ public class LogUtilTests {
         @Test
         @DisplayName("Object 배열 출력")
         void returnString_whenObjectIsPrimitiveOrStringArray() {
-            Object[] arr = { "hello", 10, 1L, true };
+            Object[] arr = { "hello", 10, 1L, true, new TestUser(1L, "aa")};
             String result = LogUtil.toLogString(arr);
+
+            System.out.println(result);
 
             assertThat(result)
                     .contains("hello")
                     .contains("10")
                     .contains("1")
-                    .contains("true");
+                    .contains("true")
+                    .contains("\"id\":1,\"name\":\"aa\",\"testUser2\":null");
         }
     }
 

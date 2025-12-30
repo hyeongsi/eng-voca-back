@@ -20,11 +20,6 @@ public class LogUtil {
                 return obj.toString();
             }
 
-            // 배열
-            if (obj.getClass().isArray()) {
-                return java.util.Arrays.deepToString((Object[]) obj);
-            }
-
             // 그 외 객체 + JSON 문자열
             return objectMapper.writeValueAsString(obj);
 
